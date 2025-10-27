@@ -1,0 +1,41 @@
+num1=int(input("enter first number"))
+num2=int(input("enter second number"))
+sum=num1+num2
+print("sum of two numbers:",sum)
+
+num1=int(input("enter first number"))
+num2=int(input("enter second number"))
+diff=num1-num2
+print("difference of two numbers:",diff)
+
+num1=int(input("enter first number"))
+num2=int(input("enter second number"))
+product=num1*num2
+print("product of two numbers:",product)
+
+num1=int(input("enter first number"))
+num2=int(input("enter second number"))
+mod=num1/num2
+print("mod of two numbers:",mod)
+
+# Program to find the remainder when one number is divided by another
+numerator = int(input("Enter the numerator: "))
+denominator = int(input("Enter the denominator: "))
+remainder = numerator % denominator
+print("The remainder is:", remainder)
+
+#Write a program to calculate the square of a number using the exponent operator.
+num=int(input("enter any number"))
+square=num**2
+print("the square of given number is",square)
+
+#Write a program to calculate the cube of a number.
+num=int(input("enter any number"))
+cube=num**3
+print("the cube of given number is",cube)
+
+
+
+
+
+

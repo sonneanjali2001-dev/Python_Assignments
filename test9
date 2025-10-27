@@ -1,0 +1,6 @@
+#Write a program to demonstrate the difference between / and // operators.
+a=44
+b=12
+c=(a/b)
+d=(a//b)
+print("the outcome of the following are",c,'',d)

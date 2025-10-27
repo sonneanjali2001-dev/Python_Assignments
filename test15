@@ -1,0 +1,10 @@
+# Program to calculate Compound Interest
+principal = float(input("Enter the principal amount: "))
+rate = float(input("Enter the annual interest rate (in %): "))
+time = float(input("Enter the time (in years): "))
+n = int(input("Enter the number of times interest is compounded per year: "))
+rate_decimal = rate / 100
+amount = principal * (1 + rate_decimal / n) ** (n * time)
+compound_interest = amount - principal
+print("The Compound Interest is:", compound_interest)
+print("Total amount after", time, "years is:", amount)

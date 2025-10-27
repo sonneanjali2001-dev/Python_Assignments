@@ -1,0 +1,6 @@
+##Write a program to find the area and circumference of a circle.
+radius=float(input("radius of the circle"))
+area=3.14*radius*radius
+circumference=2*3.14*radius
+print("area of circle",area)
+print("circumference of circle",circumference)

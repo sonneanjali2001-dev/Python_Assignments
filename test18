@@ -1,0 +1,7 @@
+#Write a program to swap two numbers without using a third variable (using + and -).
+n1=int(input("enter first number"))
+n2=int(input("enter second number"))
+n1=n1+n2
+n2=n1-n2
+n1=n1-n2
+print("after swapping",n1,n2)

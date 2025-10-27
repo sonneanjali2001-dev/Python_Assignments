@@ -1,0 +1,5 @@
+##rite a program to convert a total number of minutes into hours and minutes using // and %.
+total_minutes = int(input("Enter total number of minutes: "))
+hours = total_minutes // 60     
+minutes = total_minutes % 60     
+print(total_minutes, "minutes is equal to", hours, "hour(s) and", minutes, "minute(s).")

@@ -1,0 +1,11 @@
+##Write a program to perform all arithmetic operations on two numbers.
+a=int(input("enter the first number"))
+b=int(input("enter the second number"))
+sum=a+b
+print(sum)
+diff=a-b
+print(diff)
+multi=a*b
+print(multi)
+div=a/b
+print(div)

@@ -1,0 +1,6 @@
+##Write a program to find the perimeter of a triangle using arithmetic operators.
+a=int(input("enter first number"))
+b=int(input("enter second number"))
+c=int(input("enter third number"))
+area=a+b+c
+print("the perimeter of the triangle is",area)

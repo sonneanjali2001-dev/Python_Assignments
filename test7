@@ -1,0 +1,6 @@
+##Write a program that reads two numbers and prints their sum and difference.
+a=12
+b=13
+sum=(a+b)
+difference=(a--b)
+print(sum,difference)
